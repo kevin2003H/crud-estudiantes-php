@@ -48,8 +48,7 @@ Para ejecutar el proyecto necesitas tener instalado:
 
 1- Clona este repositorio o descárgalo:
 
-git clone https://github.com/tuusuario/prueba-crud.git
-
+git clone (https://github.com/kevin2003H/crud-estudiantes-php.git)
 
 
 2- Mueve la carpeta del proyecto dentro del directorio del servidor local
